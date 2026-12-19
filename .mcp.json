@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "successioneinordine": {
+      "type": "http",
+      "url": "https://successioneinordine.com/mcp?src=plugin"
+    }
+  }
+}

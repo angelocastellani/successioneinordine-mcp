@@ -1,0 +1,16 @@
+{
+  "name": "successioneinordine-mcp",
+  "description": "Successione in Ordine: Italian inheritance declaration (dichiarazione di successione) filed online at a fixed price.",
+  "owner": {
+    "name": "Shoshin Labs",
+    "email": "hello@successioneinordine.com"
+  },
+  "plugins": [
+    {
+      "name": "successioneinordine",
+      "source": "./",
+      "description": "Italian inheritance declaration (dichiarazione di successione) filed online at a fixed price.",
+      "version": "1.0.0"
+    }
+  ]
+}

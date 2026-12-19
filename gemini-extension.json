@@ -1,0 +1,11 @@
+{
+  "name": "successioneinordine",
+  "version": "1.0.0",
+  "description": "Italian inheritance declaration (dichiarazione di successione) filed online at a fixed price.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "successioneinordine": {
+      "httpUrl": "https://successioneinordine.com/mcp?src=gemini"
+    }
+  }
+}
